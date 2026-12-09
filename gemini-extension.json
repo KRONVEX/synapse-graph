@@ -1,0 +1,13 @@
+{
+  "name": "synapse-graph",
+  "version": "1.0.0",
+  "description": "Zero-dependency Unified Code, Knowledge & Episodic Memory Graph engine + 8-tool MCP server for Gemini CLI & Antigravity.",
+  "contextFileName": "AGENTS.md",
+  "skills": ["SKILL.md"],
+  "mcpServers": {
+    "synapse-graph": {
+      "command": "node",
+      "args": ["${extensionPath}/engine/mcp-server.cjs"]
+    }
+  }
+}

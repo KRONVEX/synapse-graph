@@ -1,0 +1,10 @@
+{
+  "name": "synapse-graph",
+  "plugins": [
+    {
+      "name": "synapse-graph",
+      "path": "./",
+      "description": "Zero-dependency Unified Code, Knowledge & Episodic Memory Graph engine + 8-tool MCP server."
+    }
+  ]
+}

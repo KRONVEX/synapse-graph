@@ -1,0 +1,13 @@
+{
+  "name": "synapse-graph",
+  "version": "1.0.0",
+  "description": "Unified Code, Knowledge & Episodic Memory Graph engine for OpenAI Codex.",
+  "skills": ["SKILL.md"],
+  "instructions": "AGENTS.md",
+  "mcpServers": {
+    "synapse-graph": {
+      "command": "node",
+      "args": ["engine/mcp-server.cjs"]
+    }
+  }
+}

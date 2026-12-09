@@ -1,0 +1,19 @@
+{
+  "name": "synapse-graph",
+  "version": "1.0.0",
+  "description": "Zero-dependency, $0 LLM Unified Code, Knowledge & Episodic Memory Graph skill + native 8-tool MCP server for AI coding agents.",
+  "license": "MIT",
+  "skills": [
+    "SKILL.md",
+    "skills/synapse-graph/SKILL.md"
+  ],
+  "rules": [
+    "AGENTS.md"
+  ],
+  "mcpServers": {
+    "synapse-graph": {
+      "command": "node",
+      "args": ["engine/mcp-server.cjs"]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "synapse-graph-marketplace",
+  "owner": {
+    "name": "SynapseGraph"
+  },
+  "plugins": [
+    {
+      "name": "synapse-graph",
+      "source": "./",
+      "description": "Zero-dependency, $0 LLM Unified Code, Knowledge & Episodic Memory Graph engine + native 8-tool MCP server."
+    }
+  ]
+}

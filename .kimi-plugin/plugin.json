@@ -1,0 +1,7 @@
+{
+  "name": "synapse-graph",
+  "version": "1.0.0",
+  "description": "Unified Code, Knowledge & Episodic Memory Graph engine ($0 LLM, zero deps).",
+  "skills": ["SKILL.md"],
+  "rules": ["AGENTS.md"]
+}

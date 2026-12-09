@@ -1,0 +1,13 @@
+{
+  "name": "synapse-graph",
+  "version": "1.0.0",
+  "description": "Unified Code, Knowledge & Episodic Memory Graph engine ($0 LLM, SQLite WAL + FTS5, PPR RepoMap, Tri-Layer Blast-Radius, Obsidian Canvas 1.0 & Bases, 8-tool MCP).",
+  "license": "MIT",
+  "skills": ["./skills/synapse-graph"],
+  "mcpServers": {
+    "synapse-graph": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/engine/mcp-server.cjs"]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "synapse-graph",
+  "version": "1.1.0",
+  "description": "Zero-dependency, $0 LLM Unified Code, Knowledge & Episodic Memory Graph engine (SQLite WAL + FTS5, Personalized PageRank, Tri-Layer Blast-Radius, Obsidian Canvas 1.0 & Bases, Offline HTML Dashboard, Cloudflare-style Code Mode V8 Sandbox & Stateless Streamable HTTP MCP Server) for 18+ AI coding agents.",
+  "main": "engine/cli.cjs",
+  "bin": {
+    "synapse-graph": "engine/cli.cjs",
+    "synapse-graph-mcp": "engine/mcp-server.cjs",
+    "synapse-install": "scripts/synapse-install.cjs"
+  },
+  "scripts": {
+    "index": "node engine/cli.cjs index --repo .",
+    "orient": "node engine/cli.cjs orient --repo .",
+    "doctor": "node engine/cli.cjs doctor --repo .",
+    "export": "node engine/cli.cjs export --format all --repo .",
+    "mcp": "node engine/mcp-server.cjs",
+    "mcp:codemode": "node engine/mcp-server.cjs --codemode",
+    "mcp:http": "node engine/mcp-server.cjs --http --port 3141",
+    "eval": "node scripts/synapse-eval.cjs",
+    "install:workspace": "node scripts/synapse-install.cjs --workspace .",
+    "install:global": "node scripts/synapse-install.cjs --global"
+  },
+  "keywords": [
+    "ai-agent",
+    "agent-skills",
+    "mcp-server",
+    "knowledge-graph",
+    "code-graph",
+    "repomap",
+    "pagerank",
+    "blast-radius",
+    "episodic-memory",
+    "obsidian",
+    "json-canvas",
+    "obsidian-bases",
+    "sqlite-fts5",
+    "vibe-coding"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

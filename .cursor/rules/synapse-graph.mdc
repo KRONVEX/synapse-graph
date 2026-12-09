@@ -1,0 +1,13 @@
+---
+description: SynapseGraph — Unified Code, Knowledge & Episodic Memory Graph (PageRank RepoMap, Tri-Layer Blast-Radius, Obsidian Canvas 1.0 & Bases, Zero-LLM Hybrid Search)
+globs: "**/*"
+alwaysApply: true
+---
+
+# SynapseGraph — Always-On Cursor Rule
+
+Use **SynapseGraph** (`synapse_orient`, `synapse_query`, `synapse_impact`, `synapse_trace`, `synapse_remember`, `synapse_doctor`, `synapse_export` via MCP or `node engine/cli.cjs`) BEFORE raw grep or bulk file reading:
+1. Run `orient` first to receive the PageRank AST-skeleton RepoMap, communities, risk hotspots, and active pitfalls.
+2. Run `query` with `--focus <active_files>` for Quad-Signal Fusion (FTS5 BM25 + Trigram/IDF + PPR + Dual-Level RRF).
+3. Run `impact` before refactoring shared symbols or reviewing git diffs (surfaces callers, execution flows, pure-deletion breakages, ADRs `#WHY`, past pitfalls, and Honest Uncertainty Markers).
+4. Run `remember` after fixing tricky bugs or making architectural choices to persist institutional memory with automatic `state_key` supersession.
